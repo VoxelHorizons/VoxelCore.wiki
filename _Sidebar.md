@@ -1,4 +1,4 @@
-**VoxelCore v1.0.0**
+**VoxelCore Guides & Tutorials**
 
 **Getting started**
 - [[Home]]
