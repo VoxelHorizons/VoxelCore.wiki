@@ -49,7 +49,7 @@ Supported block fields are `extends`, `abstract`, `display_name`, `method`, `mod
 
 Generated block items are stackable by default and use a clean stackable carrier on modern versions. Set `stackable: false` to opt into a non-stackable carrier. Minecraft 1.12–1.13 automatically use a hidden damageable carrier because those clients require durability predicates for custom inventory models. `display_name` and inherited item lore accept legacy `&` formatting codes on every supported server version.
 
-Carrier methods in this first implementation:
+Carrier methods in VoxelCore 1.0.0:
 
 | Method | Modern servers | 1.12 legacy servers | Status |
 |---|---|---|---|
@@ -65,5 +65,3 @@ On Minecraft 1.20.5 and newer, `hardness` controls survival mining time through 
 The Java resource-pack compiler generates the block model, inventory model, and complete carrier blockstate tables. The Bedrock compiler additionally generates Geyser state-specific overrides (`voxelcore-blocks.json`) and terrain atlas entries for supported cube-based definitions, using the **existing** Java block allocations. It publishes these with `voxelcore.mcpack` and `voxelcore-items.json`; a Geyser restart and Bedrock reconnect are required before the new registration can appear. Real-client validation remains required. Authors only supply the referenced texture PNGs. Every concrete block automatically receives a matching placeable inventory item, and its default drop is that item. An explicit `items:` definition with the same content ID overrides the generated item when a special 2D icon or custom item behavior is required.
 
 On Paper versions with `PlayerPickBlockEvent`, Creative middle-click on a placed custom block selects its matching VoxelCore item from the inventory, or creates one in the selected hotbar slot if absent. Older server APIs continue to load without this optional pick-block behavior.
-
-

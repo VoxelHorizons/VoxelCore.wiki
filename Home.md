@@ -8,6 +8,7 @@
 
 - **[Installation](Installation)** — Choose the correct JAR for your Minecraft server, install it, and build your first pack.
 - **[Compatibility](Compatibility)** — Minecraft version families, verified smoke-test versions, and important limitations.
+- **[Backups, Upgrades and Rollback](Upgrading-and-Backups)** — Safe updates, allocation backups and recovery.
 
 ## What VoxelCore provides
 
@@ -23,7 +24,7 @@
 
 ## More documentation
 
-The documentation is now organised in this Wiki. Use the sidebar to explore content authoring, resource packs, Bedrock integration, tooltips and currencies.
+Browse the sidebar for content authoring, resource packs, Bedrock integration, tooltips and currencies. Optional [PlaceholderAPI / ShopGUI+ integrations](Integrations) are documented separately; they are not required to run VoxelCore.
 
 ## Getting help
 

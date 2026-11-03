@@ -3,6 +3,7 @@
 - [[Installation]]
 - [[Compatibility]]
 - [[Troubleshooting]]
+- [[Backups, Upgrades and Rollback|Upgrading-and-Backups]]
 
 **Content authoring**
 - [[Content Packs|Content-Packs]]
@@ -19,6 +20,7 @@
 **Administration**
 - [[Commands and Administration|Commands-and-Administration]]
 - [[Currencies and Tokens|Currencies]]
+- [[Optional Integrations|Integrations]]
 
 **Maintainers**
 - [[Building and Releasing|Building-and-Releasing]]

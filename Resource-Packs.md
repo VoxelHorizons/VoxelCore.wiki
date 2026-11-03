@@ -6,7 +6,7 @@ Target profiles, compilation, self-hosting and delivery of Java resource packs.
 
 ## Resource-pack targets
 
-The MVP compiler intentionally exposes exact validated profiles instead of pretending one format works for an entire historical range:
+VoxelCore provides explicit validated pack profiles rather than assuming one resource-pack format works across an entire historical version range:
 
 | Target | Mode | Pack format |
 |---|---|---:|
@@ -42,5 +42,3 @@ Pack output is deterministic and stored below:
 ```text
 plugins/VoxelCore/build/resource-packs/<target>.zip
 ```
-
-
