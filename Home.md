@@ -23,7 +23,7 @@
 
 ## More documentation
 
-The full migration of existing configuration, content-authoring, Bedrock, tooltip, and currency guides is in progress. Until those Wiki pages are published and checked, the corresponding documentation remains in the repository. Do not remove those source guides prematurely.
+The documentation is now organised in this Wiki. Use the sidebar to explore content authoring, resource packs, Bedrock integration, tooltips and currencies.
 
 ## Getting help
 

@@ -51,7 +51,7 @@ plugins/VoxelCore/
     └── resource-packs/
 ```
 
-The `content/` subtree can have nested directories. Item and block identifiers come from their YAML definitions, not their filenames. Consult the existing repository README for authored examples until those examples have been transferred to the Wiki.
+The `content/` subtree can have nested directories. Item and block identifiers come from their YAML definitions, not their filenames. See [Content Packs](Content-Packs), [Custom Items](Custom-Items) and [Custom Blocks](Custom-Blocks) for examples.
 
 ## 4. Validate and build your first resource pack
 
@@ -96,7 +96,7 @@ To generate both Java and Bedrock resources after installing/updating content:
 
 The Geyser extension is **not** installed by a pack build. If you need its supported world-entity projection features, install `VoxelCore-GeyserExtension-1.0.0.jar` into the actual Geyser instance's `extensions/` folder. It uses experimental APIs associated with Geyser 2.11; confirm the exact Geyser version before deploying. Restart Geyser and reconnect Bedrock clients after mapping/pack changes. Do not install multiple extensions that try to replace the same entities.
 
-Bedrock resources and Java resource packs are separate; running a successful build does not establish real-client feature parity. For complete setup, troubleshooting and remote/proxy deployments, the detailed existing `docs/bedrock.md` guide will be migrated to a dedicated Wiki page before it is deleted.
+Bedrock resources and Java resource packs are separate; running a successful build does not establish real-client feature parity. For complete setup and remote/proxy deployments, see [Bedrock and Geyser](Bedrock-and-Geyser).
 
 ## 6. Updating or recovering
 
