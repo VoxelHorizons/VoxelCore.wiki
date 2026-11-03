@@ -1,16 +1,26 @@
 **VoxelCore v1.0.0**
 
+**Getting started**
 - [[Home]]
 - [[Installation]]
 - [[Compatibility]]
+- [[Troubleshooting]]
 
-**Further guides (migration pending)**
+**Content authoring**
+- [[Content Packs|Content-Packs]]
+- [[Custom Items|Custom-Items]]
+- [[Custom Blocks|Custom-Blocks]]
+- [[Content Actions|Actions]]
 
-- Custom Items and Blocks
-- UI, Fonts and Glyphs
-- Resource Packs and Hosting
-- Bedrock and Geyser
-- Tooltips
-- Currencies
-- Commands and Permissions
-- Troubleshooting
+**Visuals and packs**
+- [[UI, Fonts and Glyphs|UI-Fonts-and-Glyphs]]
+- [[Resource Packs and Hosting|Resource-Packs]]
+- [[Popup Tooltips|Popup-Tooltips]]
+- [[Bedrock and Geyser|Bedrock-and-Geyser]]
+
+**Administration**
+- [[Commands and Administration|Commands-and-Administration]]
+- [[Currencies and Tokens|Currencies]]
+
+**Maintainers**
+- [[Building and Releasing|Building-and-Releasing]]
