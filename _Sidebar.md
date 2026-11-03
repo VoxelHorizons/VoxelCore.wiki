@@ -1,5 +1,3 @@
-**VoxelCore Guides & Tutorials**
-
 **Getting started**
 - [[Home]]
 - [[Installation]]
